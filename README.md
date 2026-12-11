@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**jesusciber-s/jesusciber-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# jesus@ubuntu:/home/jesus$
 
-Here are some ideas to get you started:
+**1º de ASIR · Linux (Ubuntu)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+```text
+╭──────────────────────────────────────────────────────────────╮
+│ jesus@ubuntu:/home/jesus$                             [_][x] │
+├──────────────────────────────────────────────────────────────┤
+│ > whoami                                                     │
+│   jesusciber-s (1º ASIR · Ubuntu)                            │
+│ > pwd                                                        │
+│   /home/jesus                                                │
+╰──────────────────────────────────────────────────────────────╯
+```
+
+## Sobre mí
+
+Estoy cursando **1º de ASIR** (Administración de Sistemas Informáticos en Red) y utilizo **Ubuntu** como entorno principal. Me interesa especialmente la **ciberseguridad** aplicada a sistemas Linux, entender cómo proteger servicios y aprender la base técnica desde la terminal y el hardware.
+
+## Qué estoy trabajando
+
+- **Linux y Bash:** comandos diarios, gestión de archivos, permisos y automatización básica.
+- **Sistemas y Hardware:** arquitectura de equipos, instalación y administración de sistemas operativos.
+
+## Contacto
+
+- **GitHub:** [github.com/jesusciber-s](https://github.com/jesusciber-s)
