@@ -3,6 +3,9 @@
 # jesus@ubuntu:/home/jesus$
 
 **1º de ASIR · Linux (Ubuntu)**
+
+
+
 <img src="./animacion.svg" alt="Hombre tecleando en Ubuntu" />
 </div>
 
